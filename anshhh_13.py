@@ -1,0 +1,1 @@
+print("uzumaki naruto dattebayo!")
